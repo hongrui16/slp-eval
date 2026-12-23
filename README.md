@@ -1,6 +1,6 @@
 # SLP Eval
 
-Evaluation code for **Measuring Motion Diversity and Target Alignment in Sign Language Production** by Rui Hong and Jana Košecká.
+Evaluation code for **Diagnosing Collapse in Sign Language Production** by Rui Hong and Jana Košecká.
 
 Two models can have the same output distribution even if one assigns motions to the wrong sentences. This repository measures how much motions vary across clips and whether each motion is closer to its paired recording than to a shuffled recording. It also includes the motion autoencoder (MoAE) and a frame alignment check.
 
