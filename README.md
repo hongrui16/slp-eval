@@ -2,6 +2,8 @@
 
 Evaluation code for **Diagnosing Collapse in Sign Language Production** by Rui Hong and Jana Košecká.
 
+[Paper on arXiv](https://arxiv.org/abs/2606.01643) · [PDF](https://arxiv.org/pdf/2606.01643) · [BibTeX](#citation)
+
 Two models can have the same output distribution even if one assigns motions to the wrong sentences. This repository measures how much motions vary across clips and whether each motion is closer to its paired recording than to a shuffled recording. It also includes the motion autoencoder (MoAE) and a frame alignment check.
 
 ## Quick start
@@ -74,3 +76,19 @@ The dynamic time warping (DTW) score is the mean Euclidean distance along the mi
 ## Scope
 
 The repository includes the core distance metrics, a standalone MoAE training and encoding example, and tests. It omits datasets, licensed body models, trained weights, generator training and rendering. The demo runs without any of these assets.
+
+## Citation
+
+If you use this code or the diagnostic in your research, please cite our paper. The entry below uses the title of [arXiv v2](https://arxiv.org/abs/2606.01643v2).
+
+```bibtex
+@misc{hong2026conditionalcollapsesignlanguage,
+  title         = {Conditional Collapse in Sign Language Production: A Diagnostic and a Coverage Argument},
+  author        = {Rui Hong and Jana Košecká},
+  year          = {2026},
+  eprint        = {2606.01643},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2606.01643}
+}
+```
