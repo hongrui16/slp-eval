@@ -1,8 +1,6 @@
 # SLP Eval
 
-Evaluation code for **Diagnosing Collapse in Sign Language Production** by Rui Hong and Jana Košecká.
-
-[Paper on arXiv](https://arxiv.org/abs/2606.01643) · [PDF](https://arxiv.org/pdf/2606.01643) · [BibTeX](#citation)
+Evaluation code for **[Diagnosing Collapse in Sign Language Production](https://arxiv.org/abs/2606.01643)** by Rui Hong and Jana Košecká.
 
 Two models can have the same output distribution even if one assigns motions to the wrong sentences. This repository measures how much motions vary across clips and whether each motion is closer to its paired recording than to a shuffled recording. It also includes the motion autoencoder (MoAE) and a frame alignment check.
 
@@ -79,11 +77,11 @@ The repository includes the core distance metrics, a standalone MoAE training an
 
 ## Citation
 
-If you use this code or the diagnostic in your research, please cite our paper. The entry below uses the title of [arXiv v2](https://arxiv.org/abs/2606.01643v2).
+If you use this code or the diagnostic in your research, please cite our paper.
 
 ```bibtex
 @misc{hong2026conditionalcollapsesignlanguage,
-  title         = {Conditional Collapse in Sign Language Production: A Diagnostic and a Coverage Argument},
+  title         = {Diagnosing Collapse in Sign Language Production},
   author        = {Rui Hong and Jana Košecká},
   year          = {2026},
   eprint        = {2606.01643},
